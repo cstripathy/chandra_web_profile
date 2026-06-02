@@ -7,31 +7,33 @@
   <meta property="og:title" content="Chandra Sekhar Tripathy — Principal Technical Architect">
   <meta property="og:description" content="MCP Pioneer · 18+ Years · GenAI · Agentic AI · Cloud · SRE">
   <meta property="og:image" content="https://vickytripathy.in/img/IMG_3667.jpg">
-  <meta name="theme-color" content="#0f766e">
+  <meta name="theme-color" content="#0f172a">
   <title>Chandra Sekhar Tripathy — Principal Technical Architect</title>
   <style>
     :root {
-      --teal:       #0f766e;
+      --teal:       #2dd4bf;
       --teal-dark:  #0e7490;
-      --cyan:       #0891b2;
-      --teal-light: #ccfbf1;
-      --teal-bg:    #f0fdfa;
-      --text:       #1e293b;
-      --text-muted: #475569;
-      --text-faint: #94a3b8;
-      --surface:    #f8fafc;
-      --border:     #e2e8f0;
+      --cyan:       #38bdf8;
+      --teal-light: #134e4a;
+      --teal-bg:    #0d2e2b;
+      --text:       #e2e8f0;
+      --text-muted: #94a3b8;
+      --text-faint: #64748b;
+      --surface:    #1e293b;
+      --border:     #334155;
       --white:      #ffffff;
+      --bg-page:    #0f172a;
+      --bg-card:    #1e293b;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: var(--text); background: var(--white); line-height: 1.6; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: var(--text); background: var(--bg-page); line-height: 1.6; }
     a { text-decoration: none; }
     img { max-width: 100%; }
 
     /* NAV */
     nav {
-      background: rgba(15,118,110,0.96);
+      background: rgba(11,47,43,0.97);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
       position: sticky;
@@ -130,23 +132,23 @@
     /* SECTION COMMON */
     .section { padding: 64px 40px; max-width: 920px; margin: 0 auto; }
     .section-eyebrow { font-size: 11px; font-weight: 700; color: var(--teal); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 8px; }
-    .section-title { font-size: 30px; font-weight: 800; color: #0f172a; margin-bottom: 16px; }
+    .section-title { font-size: 30px; font-weight: 800; color: var(--text); margin-bottom: 16px; }
     .divider { width: 48px; height: 4px; background: linear-gradient(90deg, var(--teal), var(--cyan)); border-radius: 2px; margin-bottom: 24px; }
 
     /* ABOUT */
     .about-text { font-size: 16px; line-height: 1.85; color: var(--text-muted); }
-    .about-text strong { color: var(--text); }
+    .about-text strong { color: var(--text); font-weight: 700; }
     .about-badges { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 24px; }
     .badge {
       background: var(--teal-bg);
-      border: 1.5px solid #99f6e4;
+      border: 1.5px solid var(--teal-light);
       color: var(--teal);
       padding: 7px 16px; border-radius: 20px;
       font-size: 13px; font-weight: 600;
     }
 
     /* SKILLS */
-    .bg-surface { background: var(--surface); }
+    .bg-surface { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
     .skill-group { margin-bottom: 28px; }
     .skill-group:last-child { margin-bottom: 0; }
     .skill-group-title {
@@ -159,14 +161,14 @@
       font-size: 13px; font-weight: 500; line-height: 1;
     }
     .tag-hot {
-      background: linear-gradient(90deg, var(--teal), var(--cyan));
+      background: linear-gradient(90deg, #0f766e, #0e7490);
       color: var(--white); font-weight: 700;
     }
-    .tag-ai    { background: var(--teal-light); color: #065f46; }
-    .tag-cloud { background: #dbeafe; color: #1e40af; }
-    .tag-sec   { background: #fce7f3; color: #9d174d; }
-    .tag-devops{ background: #fef3c7; color: #92400e; }
-    .tag-data  { background: #ede9fe; color: #5b21b6; }
+    .tag-ai    { background: #0d2e2b; color: #5eead4; border: 1px solid #134e4a; }
+    .tag-cloud { background: #0c1a2e; color: #7dd3fc; border: 1px solid #1e3a5f; }
+    .tag-sec   { background: #2d0a1e; color: #f9a8d4; border: 1px solid #5b1a38; }
+    .tag-devops{ background: #2d1b00; color: #fcd34d; border: 1px solid #5c3a00; }
+    .tag-data  { background: #1a0a2e; color: #c4b5fd; border: 1px solid #3b1f6e; }
 
     /* EXPERIENCE */
     .timeline { position: relative; }
@@ -181,10 +183,10 @@
       position: absolute; left: -8px; top: 4px;
       width: 13px; height: 13px;
       border-radius: 50%; background: var(--cyan);
-      border: 2px solid var(--white);
+      border: 2px solid var(--bg-page);
       box-shadow: 0 0 0 2px var(--cyan);
     }
-    .exp-company { font-size: 19px; font-weight: 800; color: #0f172a; }
+    .exp-company { font-size: 19px; font-weight: 800; color: var(--text); }
     .exp-company span { font-size: 13px; color: var(--text-faint); font-weight: 400; }
     .exp-role { font-size: 15px; font-weight: 600; color: var(--teal); margin: 3px 0; }
     .exp-period { font-size: 13px; color: var(--text-faint); margin-bottom: 12px; }
@@ -202,7 +204,7 @@
       gap: 20px;
     }
     .project-card {
-      background: var(--white);
+      background: var(--bg-card);
       border: 1.5px solid var(--border);
       border-radius: 14px;
       padding: 26px;
@@ -210,14 +212,15 @@
     }
     .project-card:hover {
       border-color: var(--teal);
-      box-shadow: 0 4px 20px rgba(15,118,110,0.12);
+      box-shadow: 0 4px 20px rgba(45,212,191,0.12);
     }
     .project-icon { font-size: 30px; margin-bottom: 12px; }
-    .project-name { font-size: 16px; font-weight: 700; color: #0f172a; margin-bottom: 8px; }
+    .project-name { font-size: 16px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
     .project-desc { font-size: 13px; color: var(--text-muted); line-height: 1.65; }
     .project-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 14px; }
     .project-tag {
       background: var(--teal-bg); color: var(--teal);
+      border: 1px solid var(--teal-light);
       padding: 3px 10px; border-radius: 10px;
       font-size: 11px; font-weight: 600;
     }
@@ -229,11 +232,12 @@
       gap: 16px;
     }
     .leadership-card {
-      background: linear-gradient(135deg, var(--teal-bg), #e0f2fe);
+      background: linear-gradient(135deg, #0d2e2b, #0c1a2e);
+      border: 1px solid var(--border);
       border-radius: 14px; padding: 24px; text-align: center;
     }
     .leadership-icon { font-size: 34px; margin-bottom: 10px; }
-    .leadership-title { font-size: 15px; font-weight: 700; color: #0f172a; margin-bottom: 6px; }
+    .leadership-title { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
     .leadership-desc { font-size: 13px; color: var(--text-muted); line-height: 1.55; }
 
     /* RESUME CTA */
@@ -262,12 +266,12 @@
     .resume-btn-outline:hover { background: rgba(255,255,255,0.15); }
 
     /* CONTACT */
-    .contact-wrap { background: var(--surface); padding: 64px 40px; }
+    .contact-wrap { background: var(--surface); padding: 64px 40px; border-top: 1px solid var(--border); }
     .contact-inner { max-width: 920px; margin: 0 auto; text-align: center; }
     .contact-intro { color: var(--text-muted); font-size: 15px; margin-bottom: 32px; }
     .contact-cards { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
     .contact-card {
-      background: var(--white); border: 1.5px solid var(--border);
+      background: var(--bg-card); border: 1.5px solid var(--border);
       border-radius: 14px; padding: 22px 30px; min-width: 160px;
       text-align: center;
       transition: border-color 0.2s;
@@ -277,6 +281,7 @@
     .contact-icon { font-size: 26px; margin-bottom: 8px; }
     .contact-label { font-size: 10px; color: var(--text-faint); text-transform: uppercase; letter-spacing: 1px; }
     .contact-value { font-size: 13px; font-weight: 600; color: var(--teal); margin-top: 4px; }
+    .contact-value a { color: var(--teal); }
 
     /* FOOTER */
     footer {
